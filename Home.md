@@ -16,7 +16,7 @@
     SublimeLinter-contrib-scss-lint
     SublimeLinter-contrib-eslint
 
-## ST3 Plugins
+# ST3 Plugins
 
     Babel
     OpenActiveFileInFolder
