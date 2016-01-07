@@ -24,3 +24,5 @@
     MarkdownPreview
     SCSS
     TrailingSpaces
+    GitGutter
+
