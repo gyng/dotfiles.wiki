@@ -25,4 +25,4 @@
     SCSS
     TrailingSpaces
     GitGutter
-
+    Git
