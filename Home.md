@@ -17,6 +17,7 @@
     SublimeLinter-csslint
     SublimeLinter-contrib-scss-lint
     SublimeLinter-contrib-eslint
+    SublimeLinter-xmllint
 
 ## Plugins
 
@@ -29,6 +30,11 @@
     GitGutter
     Git
     Sidebar Enhancements
+    Rust
+    Color Highlighter
+    Copy Filepath With Line Numbers
+    Pretty JSON
+    
 
 [Material Theme](https://github.com/equinusocio/material-theme)
 
