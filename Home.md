@@ -41,10 +41,6 @@
 ## User Preferences
 
     {
-    	"added_words":
-    	[
-    		"irrelevent"
-    	],
     	"bold_folder_labels": true,
     	"color_scheme": "Packages/Material Theme/schemes/Material-Theme.tmTheme",
     	"font_size": 14,
